@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798069472|7769178';
+const CACHE_VERSION = '1798683404|7089395';
 /** @type {string} */
 const CACHE_PREFIX = '50 Nights-demo-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
